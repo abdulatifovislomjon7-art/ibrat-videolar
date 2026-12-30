@@ -25,3 +25,17 @@ Har kuni 03:23 UTC da bitta klip yaratiladi (vidIQ bepul kunlik kreditlari bilan
 | 5 (5 s) — kuyov qo'llarni o'padi | ⏳ kutilmoqda | | |
 | 6 (4 s) — opa jilmayadi | ⏳ kutilmoqda | | |
 | Yakuniy video (1–6 birlashtirilgan) | ⏳ kutilmoqda | | |
+
+# "Ona — tuqqan emas!" — klip holati
+
+"Qo‘llar!" tugagach boshlanadi. Promptlar: `ona-video-tayyor.md`.
+
+| Klip | Holat | Job ID | Havola |
+|---|---|---|---|
+| 1 (5 s) — qiz: "Siz mening onam emassiz!" | ⏳ kutilmoqda | | |
+| 2 (5 s) — o'gay ona: "Mayli, qizim…" | ⏳ kutilmoqda | | |
+| 3 (5 s) — tun: isitma | ⏳ kutilmoqda | | |
+| 4 (4 s) — tong: o'gay ona uxlab qolgan | ⏳ kutilmoqda | | |
+| 5 (5 s) — qiz: "Rahmat… oyi." | ⏳ kutilmoqda | | |
+| 6 (4 s) — o'gay ona jilmayadi | ⏳ kutilmoqda | | |
+| Yakuniy video (1–6 birlashtirilgan) | ⏳ kutilmoqda | | |
