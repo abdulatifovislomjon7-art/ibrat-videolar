@@ -1,0 +1,13 @@
+# "Kutish!" — klip holati
+
+Har kuni 03:23 UTC da bitta klip yaratiladi (vidIQ bepul kunlik kreditlari bilan), 480p, 9:16.
+
+| Kadr | Holat | Job ID | Havola |
+|---|---|---|---|
+| 1 (4 s) — ota ikkita kosa qo'yadi | ✅ tayyor (12 kredit) | job_732d1043-391e-4bd4-9a32-129b216c9588 | [▶ Ko'rish](https://videogen.vidiq.com/b1b066f8-ec90-486b-a426-df478caf276c/6f7ec131-d8a8-4eaf-9ffa-0c4fe5660dad_ai-proxy:minimax:MiniMax-H3-Lite:479439333490959_2b9da0ca-1167-4c0b-a6b9-5d6728305bb9.mp4) |
+| 2 (5 s) — o'g'il ofisda, telefonda | ⏳ kutilmoqda | | |
+| 3 (5 s) — ota: "Mayli, bolam…" | ⏳ kutilmoqda | | |
+| 4 (5 s) — tabassum so'nadi | ⏳ kutilmoqda | | |
+| 5 (5 s) — ota yolg'iz ovqatlanadi | ⏳ kutilmoqda | | |
+| 6 (4 s) — kosani qaytarib qo'yadi | ⏳ kutilmoqda | | |
+| Yakuniy video (1–6 birlashtirilgan) | ⏳ kutilmoqda | | |
