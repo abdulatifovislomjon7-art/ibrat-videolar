@@ -11,3 +11,17 @@ Har kuni 03:23 UTC da bitta klip yaratiladi (vidIQ bepul kunlik kreditlari bilan
 | 5 (5 s) — ota yolg'iz ovqatlanadi | ⏳ kutilmoqda | | |
 | 6 (4 s) — kosani qaytarib qo'yadi | ⏳ kutilmoqda | | |
 | Yakuniy video (1–6 birlashtirilgan) | ⏳ kutilmoqda | | |
+
+# "Qo‘llar!" — klip holati
+
+"Kutish!" tugagach boshlanadi. Promptlar: `qollar-video-tayyor.md`.
+
+| Klip | Holat | Job ID | Havola |
+|---|---|---|---|
+| 1 (5 s) — kuyov mikrofonda, opa qo'llarini yashiradi | ⏳ kutilmoqda | | |
+| 2 (4 s) — yorilgan qo'llar ko'rinadi | ⏳ kutilmoqda | | |
+| 3 (4 s) — kuyov qotib qoladi | ⏳ kutilmoqda | | |
+| 4 (5 s) — xotira: tunda tikish | ⏳ kutilmoqda | | |
+| 5 (5 s) — kuyov qo'llarni o'padi | ⏳ kutilmoqda | | |
+| 6 (4 s) — opa jilmayadi | ⏳ kutilmoqda | | |
+| Yakuniy video (1–6 birlashtirilgan) | ⏳ kutilmoqda | | |
