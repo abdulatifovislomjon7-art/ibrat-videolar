@@ -24,7 +24,7 @@
 | 6 | 4 s | ~12 | Opa ko'zida yosh, uyalib jilmayadi, qo'llarini endi yashirmaydi | **"Ba’zi opalar ukasi uchun yoshligini tikib bergan."** |
 
 ### Klip 1 — 5 s — gap bor
-- `spokenLine`: **"Bugun kelgan hammaga rahmat…"** (`spokenLanguage: uz`, `spokenBy: on_camera`)
+- `spokenLine`: **"Bugun kelgan hammaga rahmat…"** (gap prompt ichida qoladi)
 - Prompt:
   `Medium close-up, waist-up, facing camera. The groom, 25, navy suit, white shirt, short black hair, stands at a microphone in a warm golden Uzbek wedding hall and, facing the camera with his mouth moving, says in Uzbek: "Bugun kelgan hammaga rahmat…" Behind him, softly out of focus, a Uzbek woman, 32, blue atlas silk dress, white headscarf, work-worn cracked hands, smiles proudly and hides her hands inside her sleeves. Warm golden light. Static camera. Polished 3D animated feature look.`
 

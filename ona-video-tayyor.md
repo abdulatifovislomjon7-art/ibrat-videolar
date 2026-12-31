@@ -2,7 +2,7 @@
 
 **Format:** 9:16, 6 ta klip, jami ~28 soniya, 480p draft (keyin 1080p ga oshirish mumkin).
 **Narx (vidIQ, minimax-h3, 480p):** taxminan 3 kredit/soniya → **jami ~84 kredit** + birlashtirish (narxi birlashtirishdan oldin aniqlanadi).
-**Ovoz:** diktor yo'q (`voiceover: off_not_suited`). 1, 2 va 5-kliplarda qahramon kameraga qarab gapiradi (`spokenLanguage: uz`).
+**Ovoz:** diktor yo'q (`voiceover: off_not_suited`). 1, 2 va 5-kliplarda qahramon kameraga qarab gapiradi (gap prompt ichida yoziladi).
 **Montajda qo'shiladi:** ekrandagi yozuvlar, subtitrlar va musiqa (AI video harflarni buzadi).
 
 ## Qahramonlar (har promptda so'zma-so'z bir xil)
@@ -22,12 +22,12 @@
 | 6 | 4 s | ~12 | O'gay ona ko'zini ochmay jilmayadi, ko'zidan yosh oqadi: u uxlamagan edi | Yozuv: **"Ona — tuqqan emas, tun bo‘yi uxlamagan."** |
 
 ### Klip 1 — 5 s — gap bor
-- `spokenLine`: **"Siz mening onam emassiz!"** (`spokenBy: on_camera`)
+- `spokenLine`: **"Siz mening onam emassiz!"** (gap prompt ichida qoladi)
 - Prompt:
   `Medium close-up, waist-up, facing camera, at a kitchen table. A Uzbek girl, 9, two long braids, yellow pajamas, angrily pushes a plate of food away, frowning, and facing the camera with her mouth moving, she shouts in Uzbek: "Siz mening onam emassiz!" Warm kitchen light, evening. Static camera. Polished 3D animated feature look.`
 
 ### Klip 2 — 5 s — gap bor
-- `spokenLine`: **"Mayli, qizim. Sovib qolmasin."** (`spokenBy: on_camera`)
+- `spokenLine`: **"Mayli, qizim. Sovib qolmasin."** (gap prompt ichida qoladi)
 - Prompt:
   `Close-up, facing camera. A Uzbek woman, 35, light pink headscarf, grey home dress, stands in a warm kitchen; her lower lip trembles, eyes fill with tears, she swallows, then with a forced small smile, facing the camera with her mouth moving, she says softly in Uzbek: "Mayli, qizim. Sovib qolmasin." Warm kitchen light. Slow push in. Polished 3D animated feature look.`
 
@@ -38,7 +38,7 @@
 `Early morning, soft golden sunlight through curtains. A Uzbek girl, 9, two long braids, yellow pajamas, slowly wakes up in bed and sees a Uzbek woman, 35, light pink headscarf, grey home dress, asleep sitting on a chair beside the bed, still holding her hand. The girl freezes, then her eyes soften. Static camera. Polished 3D animated feature look.`
 
 ### Klip 5 — 5 s — gap bor
-- `spokenLine`: **"Rahmat… oyi."** (`spokenBy: on_camera`)
+- `spokenLine`: **"Rahmat… oyi."** (gap prompt ichida qoladi)
 - Prompt:
   `Medium close-up, waist-up, facing camera, morning golden light. A Uzbek girl, 9, two long braids, yellow pajamas, gently lays her blanket over a Uzbek woman, 35, light pink headscarf, grey home dress, who is asleep on a chair in the soft-focus foreground; the girl looks at her tenderly and, facing the camera with her mouth moving, whispers in Uzbek: "Rahmat… oyi." Slow push in. Polished 3D animated feature look.`
 
@@ -47,7 +47,7 @@
 
 ## Har bir klip uchun vidIQ sozlamalari
 
-`aspectRatio: "9:16"`, `resolution: "480p"`, `voiceover: "off_not_suited"`, `lookIntent: "described"`, `duration`: jadvaldagidek. 1, 2 va 5-kliplarga `spokenLanguage: "uz"` ham qo'shiladi.
+`aspectRatio: "9:16"`, `resolution: "480p"`, `voiceover: "off_not_suited"`, `lookIntent: "described"`, `duration`: jadvaldagidek. `spokenLine`/`spokenLanguage` yuborilmaydi (480p da rad etiladi) — o‘zbekcha gap prompt ichida qoladi.
 Avval `quoteOnly: true` bilan narx olinadi, so'ng aynan o'sha narx `expectedCredits` bilan boshlanadi.
 Barcha 6 klip tayyor bo'lgach, ular 1→6 tartibida birlashtiriladi (har klipning o'z ovozi saqlanadi).
 
