@@ -16,6 +16,11 @@
 - Sinflar orasidagi takrorlar birlashtiriladi, ma'lumot yo'qotilmaydi.
 - Tartib xronologik: 7-sinfdan 10-sinfgacha.
 - Har mavzu ichida "⚠ Chalkashtirmang" bloklari va taqqoslash jadvallari bo'ladi.
+- Muhim joylarga o'z o'rnida urg'u beriladi:
+  - muhim sana, ism va atama qalin yoziladi;
+  - tuzoqli fakt matnning o'zida rang bilan ajratiladi;
+  - farq o'sha joyning o'zida qisqa izoh bilan aytiladi.
+  Oxirgi to'plam shular ustiga qo'shimcha bo'ladi, ularning o'rnini bosmaydi.
 - Oxirida "Chalg'ituvchi va o'xshash ma'lumotlar to'plami" bo'limi bo'ladi. U quyidagilarni jamlaydi:
   - yaqin yillar va ismdosh shaxslar;
   - bir sulola hukmdorlari;
