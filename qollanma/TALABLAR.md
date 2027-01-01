@@ -30,6 +30,18 @@
   - atamalar va joy nomlari;
   - darsliklar orasidagi farqlar.
 
+## Qo'shimcha bo'limlar (hammasi kiritiladi)
+1. **Hukmdorlar shajarasi.** Har sulola uchun sxema: kim kimning o'g'li, taxtga chiqish tartibi, hukmronlik yillari.
+2. **"Asar – muallif" jadvali.** Asar, muallif, yozilgan davri, mavzusi.
+3. **Umumiy xronologiya.** 7–10-sinflardagi barcha sanalar bitta jadvalda. Bir yilda bo'lgan voqealar alohida belgilanadi.
+4. **Joy nomlari jadvali.** Tarixiy nom, hozirgi nomi (darslikda berilgan bo'lsa) va u yerda bo'lgan voqea.
+5. **Raqamlar jadvali.** Qo'shin, soliq, aholi soni, muddatlar va boshqa raqamlar.
+6. **Alifbo ko'rsatkichi.** Ism va atamalar, qo'llanmadagi bet raqami bilan.
+7. **"Imtihon oldidan" qismi.** 8–10 bet: eng muhim va eng chalkash ma'lumotlar.
+8. **Eslab qolish usullari.** Darslikdan olinmagan yordamchi usullar, shuning uchun alohida belgilanadi.
+
+Taxminiy hajm: 100–150 bet.
+
 ## Havolalar
 - Matnda havola yo'q: na jumla ichida, na mavzu boshida.
 - Istisno: darsliklar bir ma'lumotni turlicha bersa, "qaysi sinfda qanday yozilgan" sahifa raqamisiz ko'rsatiladi.
