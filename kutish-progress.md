@@ -6,7 +6,7 @@ Har kuni 03:23 UTC da bitta klip yaratiladi (vidIQ bepul kunlik kreditlari bilan
 |---|---|---|---|
 | 1 (4 s) — ota ikkita kosa qo'yadi | ✅ tayyor (12 kredit) | job_732d1043-391e-4bd4-9a32-129b216c9588 | [▶ Ko'rish](https://videogen.vidiq.com/b1b066f8-ec90-486b-a426-df478caf276c/6f7ec131-d8a8-4eaf-9ffa-0c4fe5660dad_ai-proxy:minimax:MiniMax-H3-Lite:479439333490959_2b9da0ca-1167-4c0b-a6b9-5d6728305bb9.mp4) |
 | 2 (5 s) — o'g'il ofisda, telefonda | ✅ tayyor (15 kredit, 31-dek) | job_c2c96b2a-cff0-4efb-9a99-cf3c92b8f168 | [▶ Ko'rish](https://videogen.vidiq.com/b1b066f8-ec90-486b-a426-df478caf276c/61d2581c-dbb1-417b-b3f7-f53e8c355d20_ai-proxy:minimax:MiniMax-H3-Lite:479783549817089_25a15404-b64e-4154-bebb-610a8d149725.mp4) |
-| 3 (5 s) — ota: "Mayli, bolam…" | ⏳ kutilmoqda | | |
+| 3 (5 s) — ota: "Mayli, bolam…" | ✅ tayyor (15 kredit, 1-yan) | job_23bb02c9-34b8-44b4-ab7c-e9686ee368db | [▶ Ko'rish](https://videogen.vidiq.com/b1b066f8-ec90-486b-a426-df478caf276c/5b3b7abd-1f3a-46dc-b671-ef2e9e807b23_ai-proxy:minimax:MiniMax-H3-Lite:480137373040704_06d37242-d9f1-4795-8ceb-426a35c5c77f.mp4) |
 | 4 (5 s) — tabassum so'nadi | ⏳ kutilmoqda | | |
 | 5 (5 s) — ota yolg'iz ovqatlanadi | ⏳ kutilmoqda | | |
 | 6 (4 s) — kosani qaytarib qo'yadi | ⏳ kutilmoqda | | |
