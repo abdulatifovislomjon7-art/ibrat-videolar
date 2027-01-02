@@ -1,0 +1,7 @@
+# Jarayon
+Manbalar: k7 = 7-sinf (2017, Muhammadjonov), k8 = 8-sinf (2019, Jo'rayev va b.), k9 = 9-sinf (2024), k10 = 10-sinf (2022).
+Matn: scratchpad/books/kNp.txt (pdftotext), o'quvchi skript scratchpad/rd.py (`python3 rd.py k7 A B`).
+Agar scratchpad o'chsa: PDFlar /root/.claude/uploads/39b7afe1-.../ da.
+
+## Bajarilgan
+- 1-01: 7-sinf §1–8 (bet 3–26) tayyor

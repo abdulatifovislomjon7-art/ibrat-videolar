@@ -1,0 +1,14 @@
+# Qo'llanma matni formati (PDF generatori uchun)
+- `#! Qism nomi` – katta qism sarlavhasi
+- `# Bob nomi {era=kalit}` – bob; era: ilk, arab, mustaqil, mogul, temur, xonlik, mustamlaka, sovet
+- `## ...` bo'lim, `### ...` kichik bo'lim
+- Matn ichida: `**qalin**`, `==tuzoq (qizil fon)==`, `{!⚠ izoh!}`
+- `- ` ro'yxat
+- Blok: `> [!warn] Sarlavha` (chalkashtirmang), `[!term]` atamalar, `[!key]` xulosa, `[!tip]` eslab qolish (darslikdan emas), `[!diff]` darsliklar farqi, `[!info]`; keyingi `> ` qatorlar blok ichida
+- Jadval: `| a | b |` (1-qator sarlavha); oldidan ixtiyoriy `<!--tbl blue w=2,3,3-->`
+- `::: dates` … `yil | voqea` … `:::`
+- `::: timeline` … `sana | voqea | natija` … `:::`
+- `::: person Ism | qisqa ma'lumot` … `Belgi | qiymat` … `:::`
+- `::: cause Sarlavha` … `S | sabab`, `V | voqea`, `N | natija` … `:::`
+- `::: tree Sarlavha` … 2 probel chekinish bilan daraxt … `:::`
+- `<!-- ... -->` izoh (PDFga chiqmaydi; ichki sahifa havolalari: `<!--7:12-->`)
