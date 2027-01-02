@@ -49,3 +49,21 @@
 - **Yubileylar:** Kubro 850 yillik – 1995; Jaloliddin qaror 1998, 800 yillik 1999, orden 30.08.2000.
 - **Tarixi arba’ ulus** – Mirzo Ulug‘bek asari (Jaloliddin haqida ma’lumot bor).
 - **Taynol no‘yon** (1227, Isfahon) ≠ **Shiki Xutuxu** (1221, Parvon).
+
+## Chig‘atoy ulusi
+- **Soliqlar:** kalon 1/10 (yer), qopchur 2,5% (chorva), shulen (oziq-ovqat), targ‘u 1/30 (hunarmand-savdogar).
+- **Mahmud Yalavoch** (noib, Xo‘jand; 1238 – Pekin hokimi) ≠ **Mahmud Torobiy** (g‘alvirchi, 1238 qo‘zg‘olon).
+- **Pul islohotlari:** Ma’sudbek 1271 (16 shahar) / Kebek “kepaki” (dinor 8 g, dirham 1 g).
+- **Iqto** (muddatli, meros emas) ≠ **suyurg‘ol** (meros, soliqsiz).
+- **Qoraunas** – Movarounnahrga ko‘chganlar; **jete** – Yettisuvdagilar.
+- **Qarshi** – mo‘g‘ulcha “saroy”; Kebek mo‘g‘ul hukmdorlaridan birinchi bo‘lib qarorgohni Movarounnahrga ko‘chirgan.
+- **O‘zbek xalqi** IX–XII asrlarda shakllangan; yakuniy bosqich – Qoraxoniylar; “Turkiston” nomi – VII asrdan; “Qovunchi madaniyati” – Qang‘ davri.
+
+## IX–XIII asr madaniyati
+- **Bayt ul-hikma** – IX asr, Bag‘dod; **Ma’mun akademiyasi** – 1004, Xorazm.
+- **Nomlar:** Alfraganus – Farg‘oniy; Avitsenna / Shayx ur-rais – Ibn Sino; Muallim us-soniy – Farobiy; Jorulloh – Zamaxshariy.
+- **160+ asar:** Farobiy va Beruniy; **450+:** Ibn Sino.
+- **Tug‘ilgan joy:** Quva – Farg‘oniy; Farob – Farobiy; Afshona – Ibn Sino; Kat – Beruniy; Zamaxshar – Zamaxshariy; Rishton – Marg‘inoniy; Moturid – Moturidiy.
+- **“Qutadg‘u bilig”** Koshg‘arda tugatilgan; **“Devonu lug‘otit turk”** Bag‘dodda tugatilgan.
+- **Tarkidunyochilik:** faqat Yassaviya; Kubroviya va Naqshbandiya rad etadi.
+- **Yubileylar 1998 okt.:** Buxoriy 1225, Farg‘oniy 1200. **2000:** Moturidiy 1130, Marg‘inoniy 910. **1995:** Zamaxshariy 920, Kubro 850.
