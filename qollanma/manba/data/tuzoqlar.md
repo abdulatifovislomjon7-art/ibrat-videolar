@@ -122,3 +122,17 @@
 - **Kimishek** – qiz to‘yda kiyadigan; **savkele** – kumush va marjonli bosh kiyim (qoraqalpoq).
 - **Jul:** ot zirhi (9-sinf) / Buxoroda urush solig‘i.
 - **Muhammad Solih – ikki kishi:** “Shayboniynoma” (XVI asr) / “Tarixi jadidayi Toshkand” (XIX asr).
+
+## XIX asr 2-yarmi – XX asr (10-sinf)
+- **Bosh amaldor va bosh qo‘mondon:** 8–9-sinf bilan 10-sinf boshqacha yozadi – lavozimlar jadvaliga qarang.
+- **Oqmasjid / Oqmachit** – bitta qal’a, ikki xil yozilishi; 1853 dan Perovskiy forti.
+- **Birinchi yangi usul maktabi:** 1893 – Buxoroda; Qo‘qon (1898, Salohiddin domla) – ikkinchi.
+- **Uch qurultoy:** I qurultoy (1917-yil aprel) / IV favqulodda qurultoy (noyabr, Muxtoriyat) – boshqa-boshqa.
+- **1920 – ikki respublika:** XXSR (aprel) va BXSR (oktyabr).
+- **Poytaxtlar:** Buxoro (1925 fevral–aprel) → Samarqand (1930 gacha) → Toshkent (1930).
+- **Fanlar komiteti (1932) / Fanlar akademiyasi (1943).**
+- **Alifbo:** lotin – 1929; kirill – 1940.
+- **Birinchi Qahramon / birinchi general:** Qo‘chqor Turdiyev (1942) / Sobir Rahimov (general 1943, Qahramon 1965).
+- **«Shahidlar xotirasi» (2000, qatag‘on) / Xotira maydoni (1999, urush) / «G‘alaba bog‘i» (2020).**
+- **Konstitutsiyalar:** O‘zSSR 1927; SSSR 1977; O‘zSSR 1978.
+- **Mustaqillik:** Deklaratsiya 1990-yil 20-iyun; mustaqillik 1991-yil 31-avgust; davlat tili 1989-yil 21-oktyabr.

@@ -19,6 +19,8 @@ Agar scratchpad o'chsa: PDFlar /root/.claude/uploads/39b7afe1-.../ da.
 - 2-08: umumiy – taqqoslash, harbiy salohiyat, qoloqlik, manbalar, 9-sinf sanalari (8: 150–153; 9: 176–190) tayyor — II QISM TUGADI
 - data/*: I va II qism yozildi
 
+- 3-01…3-09: 10-sinf bet 3–189 tayyor — III QISM TUGADI
+- data/*: III qism ham qo'shildi
+
 ## Keyingi
-- III qism: 10-sinf (k10) – 3-01 dan boshlab
 - So'ng: DSL→DOCX generator, qo'shimcha bo'limlar, PDF
