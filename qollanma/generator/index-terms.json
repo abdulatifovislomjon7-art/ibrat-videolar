@@ -1,0 +1,1215 @@
+{
+ "terms": [
+  {
+   "t": "«Qirq qiz» dostoni",
+   "cat": "s"
+  },
+  {
+   "t": "Abdulla Avloniy",
+   "cat": "s"
+  },
+  {
+   "t": "Abdullanoma (Sharafnomayi shohiy)",
+   "cat": "a"
+  },
+  {
+   "t": "Abdullaxon II",
+   "cat": "s"
+  },
+  {
+   "t": "Abu Ali ibn Sino",
+   "cat": "s"
+  },
+  {
+   "t": "Abu Nasr Farobiy",
+   "cat": "s"
+  },
+  {
+   "t": "Abu Rayhon Beruniy",
+   "cat": "s"
+  },
+  {
+   "t": "Abulxayrxon",
+   "cat": "s"
+  },
+  {
+   "t": "Abulg‘oziy Bahodirxon",
+   "cat": "s"
+  },
+  {
+   "t": "Afshona",
+   "cat": "j"
+  },
+  {
+   "t": "Ahmad al-Farg‘oniy (Abul Abbos Ahmad ibn Muhammad ibn Kasir)",
+   "cat": "s"
+  },
+  {
+   "t": "Ajinatepa",
+   "cat": "j"
+  },
+  {
+   "t": "Akademiya",
+   "cat": "t"
+  },
+  {
+   "t": "Al-jabr val-muqobala",
+   "cat": "a"
+  },
+  {
+   "t": "Al-jome’ as-sahih",
+   "cat": "a"
+  },
+  {
+   "t": "Al-Kashshof",
+   "cat": "a"
+  },
+  {
+   "t": "al-Komil fit-tarix",
+   "cat": "a"
+  },
+  {
+   "t": "Al-Mufassal",
+   "cat": "a"
+  },
+  {
+   "t": "Al-qonun fit-tib",
+   "cat": "a"
+  },
+  {
+   "t": "Amersfort",
+   "cat": "j"
+  },
+  {
+   "t": "Amir Temur (Amir Temur ibn Amir Tarag‘ay ibn Amir Barqul)",
+   "cat": "s"
+  },
+  {
+   "t": "Amir Temurning O‘rta Osiyo tarixida tutgan o‘rni va roli",
+   "cat": "a"
+  },
+  {
+   "t": "Amir Shohmurod",
+   "cat": "s"
+  },
+  {
+   "t": "Andijon",
+   "cat": "j"
+  },
+  {
+   "t": "Arzinjon",
+   "cat": "j"
+  },
+  {
+   "t": "Axsikat",
+   "cat": "j"
+  },
+  {
+   "t": "Axsikent",
+   "cat": "j"
+  },
+  {
+   "t": "Ashura oroli",
+   "cat": "j"
+  },
+  {
+   "t": "Balx",
+   "cat": "j"
+  },
+  {
+   "t": "Basra",
+   "cat": "j"
+  },
+  {
+   "t": "Bayt ul-hikma",
+   "cat": "j"
+  },
+  {
+   "t": "Bag‘dod",
+   "cat": "j"
+  },
+  {
+   "t": "Betpakdala",
+   "cat": "j"
+  },
+  {
+   "t": "Bevatan",
+   "cat": "t"
+  },
+  {
+   "t": "Binkat",
+   "cat": "j"
+  },
+  {
+   "t": "Biyo",
+   "cat": "j"
+  },
+  {
+   "t": "Boburnoma",
+   "cat": "a"
+  },
+  {
+   "t": "Bolasog‘un",
+   "cat": "j"
+  },
+  {
+   "t": "Budun (qora budun)",
+   "cat": "t"
+  },
+  {
+   "t": "Bulung‘ur anhori (Sheroz qishlog‘i)",
+   "cat": "j"
+  },
+  {
+   "t": "Buxoro tarixi",
+   "cat": "a"
+  },
+  {
+   "t": "Buxoro xalqining hasrati tarixi",
+   "cat": "a"
+  },
+  {
+   "t": "Buyuk Temur",
+   "cat": "a"
+  },
+  {
+   "t": "Buyuk Temur tarixi",
+   "cat": "a"
+  },
+  {
+   "t": "Bo‘zatov",
+   "cat": "j"
+  },
+  {
+   "t": "Bo‘zsuv kanali (Yunusobod)",
+   "cat": "j"
+  },
+  {
+   "t": "Damashq qishlog‘i",
+   "cat": "j"
+  },
+  {
+   "t": "Dansig (Gdansk)",
+   "cat": "j"
+  },
+  {
+   "t": "Darbadar el",
+   "cat": "a"
+  },
+  {
+   "t": "Darvozai Mansur",
+   "cat": "j"
+  },
+  {
+   "t": "Daxmayi Shohon",
+   "cat": "j"
+  },
+  {
+   "t": "Dehqon",
+   "cat": "t"
+  },
+  {
+   "t": "Delegat",
+   "cat": "t"
+  },
+  {
+   "t": "Devonu lug‘otit turk",
+   "cat": "a"
+  },
+  {
+   "t": "Diniy mutaassiblik",
+   "cat": "t"
+  },
+  {
+   "t": "Dukchi eshon",
+   "cat": "s"
+  },
+  {
+   "t": "Elsuvi (Ili)",
+   "cat": "j"
+  },
+  {
+   "t": "Eng go‘zal tarix",
+   "cat": "a"
+  },
+  {
+   "t": "Ergashtom",
+   "cat": "j"
+  },
+  {
+   "t": "Erk istar ko‘ngil",
+   "cat": "a"
+  },
+  {
+   "t": "Etnik jarayon",
+   "cat": "t"
+  },
+  {
+   "t": "Eshon",
+   "cat": "t"
+  },
+  {
+   "t": "Farob",
+   "cat": "j"
+  },
+  {
+   "t": "Farg‘ona tarixi",
+   "cat": "a"
+  },
+  {
+   "t": "Firdavs ul-iqbol",
+   "cat": "a"
+  },
+  {
+   "t": "Fozil odamlar shahri",
+   "cat": "a"
+  },
+  {
+   "t": "Front bo‘ylab",
+   "cat": "a"
+  },
+  {
+   "t": "Gandimiyon",
+   "cat": "j"
+  },
+  {
+   "t": "Garni qal’asi",
+   "cat": "j"
+  },
+  {
+   "t": "Gazli",
+   "cat": "j"
+  },
+  {
+   "t": "Gulshan ul-muluk / Gulshan ul-mulk",
+   "cat": "a"
+  },
+  {
+   "t": "Gurganch (Ko‘hna Urganch)",
+   "cat": "j"
+  },
+  {
+   "t": "Habib us-siyar",
+   "cat": "a"
+  },
+  {
+   "t": "Hadis",
+   "cat": "t"
+  },
+  {
+   "t": "Hamadon",
+   "cat": "j"
+  },
+  {
+   "t": "Hapalak, Karimquli Mehtarning sifatlari",
+   "cat": "a"
+  },
+  {
+   "t": "Hayotnoma",
+   "cat": "a"
+  },
+  {
+   "t": "Hibat ul-haqoyiq",
+   "cat": "a"
+  },
+  {
+   "t": "Hidoya",
+   "cat": "a"
+  },
+  {
+   "t": "Hikmat",
+   "cat": "a"
+  },
+  {
+   "t": "Ilono‘tti darasi",
+   "cat": "j"
+  },
+  {
+   "t": "Injil anhori",
+   "cat": "j"
+  },
+  {
+   "t": "Inoq",
+   "cat": "t"
+  },
+  {
+   "t": "Iqto",
+   "cat": "t"
+  },
+  {
+   "t": "Issiqko‘l",
+   "cat": "j"
+  },
+  {
+   "t": "Jaloliddin Manguberdi",
+   "cat": "a"
+  },
+  {
+   "t": "Jaloliddin Manguberdi (Jaloliddin ibn Alovuddin Muhammad)",
+   "cat": "s"
+  },
+  {
+   "t": "Jankent",
+   "cat": "j"
+  },
+  {
+   "t": "Junaydxon",
+   "cat": "s"
+  },
+  {
+   "t": "Kadivar",
+   "cat": "t"
+  },
+  {
+   "t": "Kafansiz ko‘milganlar",
+   "cat": "a"
+  },
+  {
+   "t": "Karmana",
+   "cat": "j"
+  },
+  {
+   "t": "Kat",
+   "cat": "j"
+  },
+  {
+   "t": "Kashovarz",
+   "cat": "t"
+  },
+  {
+   "t": "Kemerovo",
+   "cat": "j"
+  },
+  {
+   "t": "Kerder",
+   "cat": "j"
+  },
+  {
+   "t": "Kerovchi, To‘ytepa, Bo‘ka",
+   "cat": "j"
+  },
+  {
+   "t": "Kitob at-Tavhid",
+   "cat": "a"
+  },
+  {
+   "t": "Kletskiy",
+   "cat": "j"
+  },
+  {
+   "t": "Kogon (Yangi Buxoro)",
+   "cat": "j"
+  },
+  {
+   "t": "Konigil",
+   "cat": "j"
+  },
+  {
+   "t": "Konko‘l (Konigil)",
+   "cat": "j"
+  },
+  {
+   "t": "Koza",
+   "cat": "j"
+  },
+  {
+   "t": "Koshg‘ar",
+   "cat": "j"
+  },
+  {
+   "t": "Koshg‘ar (Qashqar), Oltishahar",
+   "cat": "j"
+  },
+  {
+   "t": "Ko‘ksaroy",
+   "cat": "j"
+  },
+  {
+   "t": "Madinat ash-Shosh",
+   "cat": "j"
+  },
+  {
+   "t": "Madrasa",
+   "cat": "t"
+  },
+  {
+   "t": "Madrasayi Mir",
+   "cat": "j"
+  },
+  {
+   "t": "Mahmudxo‘ja Behbudiy",
+   "cat": "s"
+  },
+  {
+   "t": "Majmuayi shoiron",
+   "cat": "a"
+  },
+  {
+   "t": "Mang‘ishloq",
+   "cat": "j"
+  },
+  {
+   "t": "Maqom",
+   "cat": "t"
+  },
+  {
+   "t": "Marog‘a",
+   "cat": "j"
+  },
+  {
+   "t": "Maykop",
+   "cat": "j"
+  },
+  {
+   "t": "Mingtepa",
+   "cat": "j"
+  },
+  {
+   "t": "Moturid",
+   "cat": "j"
+  },
+  {
+   "t": "Movarounnahr",
+   "cat": "j"
+  },
+  {
+   "t": "Muhammad ibn Muso al-Xorazmiy",
+   "cat": "s"
+  },
+  {
+   "t": "Muhammad Rahimxon I",
+   "cat": "s"
+  },
+  {
+   "t": "Muhammad Rizo Ogahiy",
+   "cat": "s"
+  },
+  {
+   "t": "Muhammad Shayboniyxon",
+   "cat": "s"
+  },
+  {
+   "t": "Muhojirlar tarixi",
+   "cat": "a"
+  },
+  {
+   "t": "Munavvarqori Abdurashidxonov",
+   "cat": "s"
+  },
+  {
+   "t": "Munis Xorazmiy",
+   "cat": "s"
+  },
+  {
+   "t": "Muntaxab ut-tavorix (Saralangan tarixlar)",
+   "cat": "a"
+  },
+  {
+   "t": "Muqanna",
+   "cat": "a"
+  },
+  {
+   "t": "Muqanna (Hoshim ibn Hakim)",
+   "cat": "s"
+  },
+  {
+   "t": "Muqanna isyoni (ocherk)",
+   "cat": "a"
+  },
+  {
+   "t": "Muruntov",
+   "cat": "j"
+  },
+  {
+   "t": "Mug‘ qal’asi",
+   "cat": "j"
+  },
+  {
+   "t": "Najmiddin Kubro (Ahmad ibn Umar Xivaqiy)",
+   "cat": "s"
+  },
+  {
+   "t": "Namangan",
+   "cat": "j"
+  },
+  {
+   "t": "Narshax",
+   "cat": "j"
+  },
+  {
+   "t": "Navoiy",
+   "cat": "a"
+  },
+  {
+   "t": "Navoiy, Zarafshon, Uchquduq",
+   "cat": "j"
+  },
+  {
+   "t": "Nishopur",
+   "cat": "j"
+  },
+  {
+   "t": "Obidara",
+   "cat": "j"
+  },
+  {
+   "t": "Obirahmat anhori",
+   "cat": "j"
+  },
+  {
+   "t": "Omongeldi, Oydo‘stbiy, Ernazarbiy, Avlodlar",
+   "cat": "a"
+  },
+  {
+   "t": "Onon",
+   "cat": "j"
+  },
+  {
+   "t": "Oqmasjid",
+   "cat": "j"
+  },
+  {
+   "t": "Oqmachit (Oqmasjid)",
+   "cat": "j"
+  },
+  {
+   "t": "Padarkush",
+   "cat": "a"
+  },
+  {
+   "t": "Parak",
+   "cat": "j"
+  },
+  {
+   "t": "Parokandalik",
+   "cat": "t"
+  },
+  {
+   "t": "Parvon dashti",
+   "cat": "j"
+  },
+  {
+   "t": "Pastog‘ darasi",
+   "cat": "j"
+  },
+  {
+   "t": "Pishpak",
+   "cat": "j"
+  },
+  {
+   "t": "Poykant va Varaxsha",
+   "cat": "j"
+  },
+  {
+   "t": "Qadimgi xalqlardan qolgan yodgorliklar",
+   "cat": "a"
+  },
+  {
+   "t": "Qahramonlik simfoniyasi",
+   "cat": "a"
+  },
+  {
+   "t": "Qarshi",
+   "cat": "j"
+  },
+  {
+   "t": "Qasri Hinduvon",
+   "cat": "j"
+  },
+  {
+   "t": "Qiyomat qarz",
+   "cat": "a"
+  },
+  {
+   "t": "Qizilravot",
+   "cat": "j"
+  },
+  {
+   "t": "Qonuni Ma’sudiy",
+   "cat": "a"
+  },
+  {
+   "t": "Qorabog‘",
+   "cat": "j"
+  },
+  {
+   "t": "Qutadg‘u bilig",
+   "cat": "a"
+  },
+  {
+   "t": "Quva",
+   "cat": "j"
+  },
+  {
+   "t": "Quvasoy",
+   "cat": "j"
+  },
+  {
+   "t": "Quyosh qoraymas",
+   "cat": "a"
+  },
+  {
+   "t": "Qushbegi",
+   "cat": "t"
+  },
+  {
+   "t": "Qo‘biz (qil qo‘biz, qobuz)",
+   "cat": "t"
+  },
+  {
+   "t": "Qo‘lingga qurol ol!",
+   "cat": "a"
+  },
+  {
+   "t": "Qo‘ng‘irot va Chimboy",
+   "cat": "j"
+  },
+  {
+   "t": "Qo‘qon",
+   "cat": "j"
+  },
+  {
+   "t": "Qo‘qon xonligi tarixi",
+   "cat": "a"
+  },
+  {
+   "t": "Raim istehkomi",
+   "cat": "j"
+  },
+  {
+   "t": "Ravzat us-safo",
+   "cat": "a"
+  },
+  {
+   "t": "Ray",
+   "cat": "j"
+  },
+  {
+   "t": "Registon (Buxoro)",
+   "cat": "j"
+  },
+  {
+   "t": "Riyoz ud-davla, Zubdat ut-tavorix, Shohidi iqbol",
+   "cat": "a"
+  },
+  {
+   "t": "Rishton",
+   "cat": "j"
+  },
+  {
+   "t": "Robiya saroyi",
+   "cat": "j"
+  },
+  {
+   "t": "Sabot ul-ojizin",
+   "cat": "a"
+  },
+  {
+   "t": "Samarqandga sayohat kundaligi",
+   "cat": "a"
+  },
+  {
+   "t": "Samoviy harakatlar va umumiy ilmi nujum",
+   "cat": "a"
+  },
+  {
+   "t": "Sarbadorlar",
+   "cat": "t"
+  },
+  {
+   "t": "Savodi ta’lim",
+   "cat": "a"
+  },
+  {
+   "t": "Sen yetim emassan",
+   "cat": "a"
+  },
+  {
+   "t": "Sind (Hind) daryosi",
+   "cat": "j"
+  },
+  {
+   "t": "Siyrat as-sulton Jalol ad-Din Mengburni",
+   "cat": "a"
+  },
+  {
+   "t": "Sig‘noq",
+   "cat": "j"
+  },
+  {
+   "t": "Skifiyalik Tamerlanning ulug‘vorligi",
+   "cat": "a"
+  },
+  {
+   "t": "Sobir Rahimov",
+   "cat": "s"
+  },
+  {
+   "t": "Som qal’asi",
+   "cat": "j"
+  },
+  {
+   "t": "Sultonband",
+   "cat": "j"
+  },
+  {
+   "t": "Suyob",
+   "cat": "j"
+  },
+  {
+   "t": "Tabriz",
+   "cat": "j"
+  },
+  {
+   "t": "Talos vodiysi",
+   "cat": "j"
+  },
+  {
+   "t": "Tamg‘a",
+   "cat": "t"
+  },
+  {
+   "t": "Tanob",
+   "cat": "t"
+  },
+  {
+   "t": "Tarixi Abulfayzxon",
+   "cat": "a"
+  },
+  {
+   "t": "Tarixi arba’ ulus",
+   "cat": "a"
+  },
+  {
+   "t": "Tarixi jadidayi Toshkand",
+   "cat": "a"
+  },
+  {
+   "t": "Tarixi jahonkushoy",
+   "cat": "a"
+  },
+  {
+   "t": "Tarixi jahonnamoy",
+   "cat": "a"
+  },
+  {
+   "t": "Tarixi Ma’sudiy",
+   "cat": "a"
+  },
+  {
+   "t": "Tarixi Rashidiy",
+   "cat": "a"
+  },
+  {
+   "t": "Tarixi Turkiston",
+   "cat": "a"
+  },
+  {
+   "t": "Tarjimon",
+   "cat": "a"
+  },
+  {
+   "t": "Tarnob",
+   "cat": "j"
+  },
+  {
+   "t": "Taroz",
+   "cat": "j"
+  },
+  {
+   "t": "Temur tuzuklari",
+   "cat": "a"
+  },
+  {
+   "t": "Tepaqo‘rg‘on",
+   "cat": "j"
+  },
+  {
+   "t": "Terek (Tarak)",
+   "cat": "j"
+  },
+  {
+   "t": "Torob",
+   "cat": "j"
+  },
+  {
+   "t": "Toshkent",
+   "cat": "j"
+  },
+  {
+   "t": "Trudolyubovka",
+   "cat": "j"
+  },
+  {
+   "t": "Tunkat",
+   "cat": "j"
+  },
+  {
+   "t": "Tuproqqal’a",
+   "cat": "j"
+  },
+  {
+   "t": "To‘lg‘ama",
+   "cat": "t"
+  },
+  {
+   "t": "Ubaydullaxon",
+   "cat": "s"
+  },
+  {
+   "t": "Ufq",
+   "cat": "a"
+  },
+  {
+   "t": "Ulus",
+   "cat": "t"
+  },
+  {
+   "t": "Ulug‘nahr",
+   "cat": "j"
+  },
+  {
+   "t": "Umarnoma (Shohnomayi Umarxon)",
+   "cat": "a"
+  },
+  {
+   "t": "Urgut",
+   "cat": "j"
+  },
+  {
+   "t": "Urush yo‘llarida",
+   "cat": "a"
+  },
+  {
+   "t": "Urushning so‘nggi qurboni",
+   "cat": "a"
+  },
+  {
+   "t": "Vador",
+   "cat": "j"
+  },
+  {
+   "t": "Valiyon qal’asi",
+   "cat": "j"
+  },
+  {
+   "t": "Xamsa",
+   "cat": "a"
+  },
+  {
+   "t": "Xartang",
+   "cat": "j"
+  },
+  {
+   "t": "Xiroj",
+   "cat": "t"
+  },
+  {
+   "t": "Xiva tarixi (1872–1911)",
+   "cat": "a"
+  },
+  {
+   "t": "Xoja Ilg‘or",
+   "cat": "j"
+  },
+  {
+   "t": "Xonbaliq",
+   "cat": "j"
+  },
+  {
+   "t": "Xudoybergan Devonov",
+   "cat": "s"
+  },
+  {
+   "t": "Xuroson",
+   "cat": "j"
+  },
+  {
+   "t": "Xutba",
+   "cat": "t"
+  },
+  {
+   "t": "Xo‘jand",
+   "cat": "j"
+  },
+  {
+   "t": "Xo‘jayli",
+   "cat": "j"
+  },
+  {
+   "t": "Yalangto‘sh Bahodir",
+   "cat": "s"
+  },
+  {
+   "t": "Yangikent",
+   "cat": "j"
+  },
+  {
+   "t": "Yerjar",
+   "cat": "j"
+  },
+  {
+   "t": "Yom",
+   "cat": "t"
+  },
+  {
+   "t": "Yovga o‘lim!",
+   "cat": "a"
+  },
+  {
+   "t": "Yusuf va Zulayho",
+   "cat": "a"
+  },
+  {
+   "t": "Zafarnoma",
+   "cat": "a"
+  },
+  {
+   "t": "Zahiriddin Muhammad Bobur",
+   "cat": "s"
+  },
+  {
+   "t": "Zamaxshar",
+   "cat": "j"
+  },
+  {
+   "t": "Zandana",
+   "cat": "j"
+  },
+  {
+   "t": "Zarbulmasal",
+   "cat": "a"
+  },
+  {
+   "t": "Ziji jadidi Ko‘ragoniy",
+   "cat": "a"
+  },
+  {
+   "t": "Zirabuloq",
+   "cat": "j"
+  },
+  {
+   "t": "O‘ratepa",
+   "cat": "j"
+  },
+  {
+   "t": "O‘tkan kunlar",
+   "cat": "a"
+  },
+  {
+   "t": "O‘tror",
+   "cat": "j"
+  },
+  {
+   "t": "O‘tukan vodiysi",
+   "cat": "j"
+  },
+  {
+   "t": "G‘azna",
+   "cat": "j"
+  },
+  {
+   "t": "Shajarayi turk",
+   "cat": "a"
+  },
+  {
+   "t": "Sharof Rashidov",
+   "cat": "s"
+  },
+  {
+   "t": "Shayboniynoma (doston)",
+   "cat": "a"
+  },
+  {
+   "t": "Shayboniynoma (nasr)",
+   "cat": "a"
+  },
+  {
+   "t": "Shayxontohur, Beshyog‘och, Ko‘kcha, Sebzor",
+   "cat": "j"
+  },
+  {
+   "t": "Shohnoma",
+   "cat": "a"
+  },
+  {
+   "t": "Shohnomayi nusratpayom",
+   "cat": "a"
+  },
+  {
+   "t": "Chirchiq bo‘yi (Toshkent–Chinoz)",
+   "cat": "j"
+  },
+  {
+   "t": "Chokar",
+   "cat": "t"
+  },
+  {
+   "t": "Chorsu",
+   "cat": "t"
+  },
+  {
+   "t": "Chubuq",
+   "cat": "j"
+  }
+ ],
+ "warns": [
+  "Chalkashtirmang: dehqon – kashovarz – kadivar",
+  "Chalkashtirmang: 456-yil – ikki voqea",
+  "Chalkashtirmang: poytaxt Balx",
+  "Chalkashtirmang: Abruy",
+  "Chalkashtirmang: hukmdor unvonlari",
+  "Chalkashtirmang: yozuvlarning asosi",
+  "Chalkashtirmang: Qutayba yurishlari tartibi",
+  "Chalkashtirmang: soliq ulushlari",
+  "Chalkashtirmang: oq kiyimlilar va qora kiyimlilar",
+  "Chalkashtirmang: “Lays” va “Abul Abbos” ismlari",
+  "Chalkashtirmang: xalifalar va noiblar",
+  "Chalkashtirmang: kimga bag‘ishlangan?",
+  "Chalkashtirmang: Bolasog‘un",
+  "Chalkashtirmang: “Bug‘roxon”lar",
+  "Chalkashtirmang: Talos vodiysidagi ikki jang",
+  "Chalkashtirmang: Xorazm kimlarga qaram bo‘lgan",
+  "Chalkashtirmang: Nuh va Mahmud ismlari",
+  "Chalkashtirmang: elchilar",
+  "Chalkashtirmang: Temur Malik – Amir Temur emas",
+  "Chalkashtirmang: Parvon va Sind",
+  "Chalkashtirmang: yubileylar",
+  "Chalkashtirmang: 1/10 soliqlar",
+  "Chalkashtirmang: ikki Mahmud",
+  "Chalkashtirmang: pul islohotlari",
+  "Chalkashtirmang: iqto va suyurg‘ol",
+  "Chalkashtirmang: qoraunas va jete",
+  "Chalkashtirmang: etnogenez sanalari",
+  "Chalkashtirmang: “Bayt ul-hikma” va “Ma’mun akademiyasi”",
+  "Chalkashtirmang: 160 dan ortiq asar",
+  "Chalkashtirmang: G‘arbdagi nomlar va unvonlar",
+  "Chalkashtirmang: XII asrda lotinchaga tarjima qilinganlar",
+  "Chalkashtirmang: “Qutadg‘u bilig” va “Devonu lug‘otit turk”",
+  "Chalkashtirmang: yubileylar (1998 va 2000)",
+  "Chalkashtirmang: tarkidunyochilik",
+  "Chalkashtirmang: sarbadorlar taqdiri",
+  "Chalkashtirmang: Loy jangi",
+  "Chalkashtirmang: qo‘shin atamalari",
+  "Chalkashtirmang: Genrixlar",
+  "Chalkashtirmang: Temurning sanalari",
+  "Chalkashtirmang: “Sheroz” nomi",
+  "Chalkashtirmang: Ulug‘bekning o‘g‘illari",
+  "Chalkashtirmang: “Damashq” va “Sheroz” qishloqlari",
+  "Chalkashtirmang: Abulqosim Bobur va Zahiriddin Muhammad Bobur",
+  "Chalkashtirmang: tamg‘a",
+  "Chalkashtirmang: yer egaligi shakllari uch davrda",
+  "Chalkashtirmang: 2,5% soliqlar",
+  "Chalkashtirmang: yulduzlar soni",
+  "Chalkashtirmang: “Ravzat us-safo”",
+  "Chalkashtirmang: unvonlar",
+  "Chalkashtirmang: Boburning janglari",
+  "Chalkashtirmang: Samarqand necha marta olingan",
+  "Chalkashtirmang: Marv yaqinidagi jang",
+  "Chalkashtirmang: ikki Ubaydulla",
+  "Chalkashtirmang: ikki Pirmuhammad",
+  "1708 islohotining raqamlari",
+  "Chalkashtirmang: qabilalar",
+  "Chalkashtirmang: naqib",
+  "Elchi bilan ishlaganlar",
+  "Chalkashtirmang: tug‘chi va yalovbardor",
+  "Chalkashtirmang: mulki xolis ulushlari",
+  "Uch pul islohoti",
+  "Chalkashtirmang: suv inshootlari hajmi",
+  "Chalkashtirmang: Rossiya elchilari",
+  "Ikki “Shayboniynoma”",
+  "Chalkashtirmang: kim qayerda",
+  "Chalkashtirmang: Buxorodagi Ulug‘bek madrasasi qarshisidagi madrasa",
+  "Chalkashtirmang: Muhammad Hakimbiy va Muhammad Rahimbiy",
+  "Chalkashtirmang: 1842",
+  "Chalkashtirmang: to‘qsoba",
+  "Chalkashtirmang: navkar",
+  "Chalkashtirmang: xiroj va zakot ulushlari",
+  "Chalkashtirmang: XVIII–XIX asr elchilari",
+  "Chalkashtirmang: ikki Elbarsxon",
+  "Chalkashtirmang: Kengash faqat Xivada",
+  "Pahlavon Mahmud maqbarasiga kimlar dafn etilgan?",
+  "Chalkashtirmang: bosh vazir kim?",
+  "Chalkashtirmang: naqib",
+  "Chalkashtirmang: yer solig‘ining nomi",
+  "Chalkashtirmang: 1839 va 1842",
+  "Chalkashtirmang: tog‘a-jiyan va ularning asarlari",
+  "Chalkashtirmang: Kalta minor va Qutb minor",
+  "Chalkashtirmang: Florio Beneveni",
+  "Chalkashtirmang: 1556 yili",
+  "Chalkashtirmang: ikki Abulxayrxon",
+  "Chalkashtirmang: Bo‘zatov va Ernazar",
+  "Chalkashtirmang: “Darbadar el” va “Bo‘zatov”",
+  "Chalkashtirmang: kimishek va savkele",
+  "Chalkashtirmang: uchta o‘zbek davlati va sulolalar",
+  "Chalkashtirmang: “-biy” va “-xon”",
+  "Chalkashtirmang: kim birinchi xon",
+  "Chalkashtirmang: pul zarb etish",
+  "Tuzoq: Bosh vazir uch xonlikda",
+  "Chalkashtirmang: navkariya va muntazam qo‘shin",
+  "Tuzoq: chorikor va koranda",
+  "Chalkashtirmang: 1784 va 1785",
+  "Chalkashtirmang: Changling va Chin",
+  "Chalkashtirmang: Qo‘qon elchilari Rossiyaga",
+  "Chalkashtirmang: So‘fi Olloyor asarlari",
+  "Nodiraning uch taxallusi",
+  "Chalkashtirmang: Mashrab va Qo‘qon davlati",
+  "Chalkashtirmang: hajvchi va masalchi",
+  "Chalkashtirmang: Fazliy Namangoniy",
+  "Chalkashtirmang: Madrasayi Mir va Mir Arab",
+  "Tuzoq: uch xonlikdagi “birinchilar”",
+  "Chalkashtirmang: uch xonlik qo‘shini kiyimi",
+  "Chalkashtirmang: “jul” so‘zi",
+  "Chalkashtirmang: Muhammad Solih va Muhammad Haydar",
+  "Chalkashtirmang: 1620-yil",
+  "Chalkashtirmang: devonbegi",
+  "Chalkashtirmang: ingliz vakillari",
+  "Chalkashtirmang: ikki istehkom chizig‘i",
+  "Chalkashtirmang: 1865 va 1867",
+  "Chalkashtirmang: shartnomalar",
+  "Chalkashtirmang: Xo‘jand va Jizzax",
+  "Chalkashtirmang: bir va ikki bosqichli tizim",
+  "Chalkashtirmang: mingboshi",
+  "Raqamlar tuzog‘i",
+  "Chalkashtirmang: 1873 va 1885",
+  "Chalkashtirmang: Aleksandrlar",
+  "Chalkashtirmang: qo‘zg‘olon rahbarlari",
+  "Chalkashtirmang: iyun sanalari 1892",
+  "Chalkashtirmang: kim urushga, kim mardikorlikka",
+  "Chalkashtirmang: 1885-yil",
+  "Raqamlar tuzog‘i: 350",
+  "Chalkashtirmang: yoshlar",
+  "Chalkashtirmang: beklarbegi",
+  "Chalkashtirmang: «Qirq qiz» ismlari",
+  "Chalkashtirmang: 1893",
+  "Chalkashtirmang: Xiva oqimlari",
+  "Chalkashtirmang: darsliklar mualliflari",
+  "Raqamlar tuzog‘i: «Tarbiyai atfol»",
+  "Chalkashtirmang: olimlar va tog‘lar",
+  "Chalkashtirmang: cholg‘ular",
+  "Chalkashtirmang: qurultoylar",
+  "Raqam tuzog‘i: Muxtoriyat",
+  "Chalkashtirmang: amir va Peterburg",
+  "Chalkashtirmang: respublikalar va raislar",
+  "Raqamlar tuzog‘i",
+  "Chalkashtirmang: halok bo‘lgan joy va yil",
+  "Chalkashtirmang: kim qaysi respublika tarkibida",
+  "Chalkashtirmang: fevral 1925",
+  "Raqamlar tuzog‘i: desyatinalar",
+  "Chalkashtirmang: yer-suv islohoti bosqichlari",
+  "Chalkashtirmang: 1929 – 1930 – 1932 – 1939",
+  "Chalkashtirmang: alifbo sanalari",
+  "Chalkashtirmang: «Hujum» sanalari",
+  "Raqamlar tuzog‘i: Munavvarqori ishi",
+  "Chalkashtirmang: oktyabr 1938",
+  "Raqamlar tuzog‘i: «1,5 mln» va «1,95 mln»",
+  "Chalkashtirmang: Sobir Rahimov sanalari",
+  "Chalkashtirmang: Berlin aprel sanalari",
+  "Chalkashtirmang: xotira sanalari",
+  "Chalkashtirmang: Fanlar komiteti va Fanlar akademiyasi",
+  "Chalkashtirmang: konlar va sanalar",
+  "O‘zSSR konstitutsiyalari",
+  "Raqamlar tuzog‘i: «paxta ishi»",
+  "Chalkashtirmang: mustaqillik hujjatlari"
+ ]
+}
