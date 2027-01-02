@@ -24,3 +24,8 @@ Agar scratchpad o'chsa: PDFlar /root/.claude/uploads/39b7afe1-.../ da.
 
 ## Keyingi
 - So'ng: DSL→DOCX generator, qo'shimcha bo'limlar, PDF
+
+## Yig'ish (TAYYOR)
+- `generator/build.sh [chiqish.pdf]` – 2 o'tishli yig'ish (DOCX → PDF → ko'rsatkich sahifalari → yakuniy PDF).
+- Ilovalar: A shajara, B xronologiya, C asarlar, D joylar, E raqamlar, F tuzoqlar, G imtihon oldidan, H eslab qolish, I alifbo ko'rsatkichi.
+- Yakuniy PDF: `Ozbekiston-tarixi-DTM-qollanma.pdf` (167 bet).
