@@ -1,0 +1,7 @@
+{
+  "name": "sinov-video",
+  "private": true,
+  "type": "module",
+  "scripts": { "render": "node render.mjs" },
+  "dependencies": { "gsap": "^3.13.0" }
+}
