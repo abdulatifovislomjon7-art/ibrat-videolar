@@ -12,3 +12,13 @@ Agar scratchpad o'chsa: PDFlar /root/.claude/uploads/39b7afe1-.../ da.
 - 1-06: 7-sinf §27–30 (bet 91–108) tayyor
 - 1-07: 7-sinf §31–36 (bet 109–133) tayyor
 - 1-08: 7-sinf §37–43 (bet 133–156) tayyor — I QISM TUGADI
+- 2-01…2-04: 8-sinf bet 5–79, 9-sinf bet 5–89 (shayboniylar, Buxoro xonligi, mang'itlar) tayyor
+- 2-05: Xiva xonligi (8: 80–109; 9: 90–118) tayyor
+- 2-06: qoraqalpoqlar (8: 110–117; 9: 120–140) tayyor
+- 2-07: Qo'qon xonligi (8: 118–149; 9: 142–175) tayyor
+- 2-08: umumiy – taqqoslash, harbiy salohiyat, qoloqlik, manbalar, 9-sinf sanalari (8: 150–153; 9: 176–190) tayyor — II QISM TUGADI
+- data/*: I va II qism yozildi
+
+## Keyingi
+- III qism: 10-sinf (k10) – 3-01 dan boshlab
+- So'ng: DSL→DOCX generator, qo'shimcha bo'limlar, PDF

@@ -89,3 +89,36 @@
 - **Unvonlar:** Moniyi Soniy – Behzod; Aflotuni zamon – Qozizoda Rumiy; davrining Ptolomeyi – Ali Qushchi; Qiblat ul-kuttob / Sulton ul-xattotin – Sultonali Mashhadiy; nasta’liq – Mirali Tabriziy.
 - **Zakot** va **qopchur** – ikkalasi chorvadan 2,5%.
 - **Yer egaligi:** mo‘g‘ullarda “mulki inju”, temuriylarda “jamoa yerlari”.
+
+## Uch xonlik (XVI – XIX asr o‘rtasi)
+- **Bosh vazir:** Buxoro – qushbegi; Xiva – mehtar; Qo‘qon – mingboshi (1810-gacha qushbegi). Qo‘qonda mehtar – devonbegi o‘rinbosari.
+- **Yer solig‘i:** Buxoro va Qo‘qon – xiroj; Xiva – salg‘ut. Qoraqalpoqlarda ham salg‘ut.
+- **Unvonlar:** 1756 – amir (Buxoro); 1804 – xon (Xiva, Eltuzar); 1805 – xon (Qo‘qon, Olimxon). 9-sinf: minglardan birinchi xon – Erdona.
+- **Amalda va rasman:** Buxoro – 1747/1756; Xiva – 1770/1804.
+- **Pul:** 1708 – Ubaydullaxon II; 1776 – Norbo‘tabiy falsi; 1785 – Shohmurod; 1805 – Olimxon kumush tangasi; 1817 – Umarxon “Amir al-muslimin”.
+- **Navkariya:** Buxoro (Amir Haydar) va Qo‘qon (8-sinf, Olimxon 1805). 9-sinf Qo‘qonda – askariya.
+- **Harbiy bosh qo‘mondon (9-sinf):** Buxoro – vaziri harb; Xiva – yasovulboshi; Qo‘qon – mingboshi.
+- **Qo‘shin kiyimi:** Buxoro – kamzul, oq shim, qorako‘l telpak; Qo‘qon – qizil-moviy chopon, sariq shim, oq salla; Xiva – maxsus kiyim yo‘q.
+- **Ikki Abulxayrxon:** ko‘chmanchi o‘zbeklar xoni (1428–1468) / Kichik juz xoni (XVIII asr).
+- **1556:** Rossiya Ashtarxonni oldi / qoraqalpoqlar Sirdaryoga / Abdullaxon II Buxoroni oldi.
+- **1620:** Axsikent zilzilasi / Xoxlov elchiligi.
+- **1784 va 1785:** Toshkent bekligi / Shohmurod pul islohoti.
+- **1831 yoki 1832:** Pekin shartnomasi (9-sinf matni 1831; 8-sinf va 9-sinf sanalari 1832); 9-sinfda yana 1813-yilgi shartnoma boj haqida.
+- **1842 – ko‘p voqea:** Nasrullo Qo‘qonni oldi; Nodira, Madalixon qatl; Sheralixon; Xivada “Majburiyatlar akti”; Sulton Mahmudxon elchilari Nikolay I da.
+- **Qipchoqlar:** 1845–1852, Musulmonqul; 1852-yil 9-oktabr – qirg‘in (8-sinf).
+- **Chorikor 1/4, koranda 1/2** (Qo‘qon); Xivada koranda – xususiy yer ijarachisi.
+- **Maktab/madrasa 350:** 8-sinf – 350 maktabxona; 9-sinf – 350 dan ortiq madrasa.
+- **“Sabot ul-ojizin”** – turkiy; **“Maslak ul-muttaqin”** – forscha asl nusxa.
+- **Fazliy Namangoniy:** 1821 “Majmuayi shoiron”, 1822 “Umarnoma”.
+- **Maxmur** – hajviya (“Hapalak”); **Gulxaniy** – masal (“Zarbulmasal”).
+- **Uvaysiy:** 1779–1845 (matn) / 1780–1841 (9-sinf sanalari).
+- **Nodira taxalluslari:** Nodira, Komila, Maknuna.
+- **Madrasayi Mir** (Qo‘qon, Norbo‘tabiy) ≠ **Mir Arab** (Buxoro).
+- **“Oltin beshik”:** 8-sinf – Bobur shayboniylardan qochib Farg‘ona orqali; 9-sinf – Kobulga ketayotib.
+- **Oydo‘stbiy:** 8-sinf – qatl etildi; 9-sinf – jangda 2 o‘g‘li bilan halok bo‘ldi.
+- **Jung‘orlar 1723 dan keyin qoraqalpoqlar:** 8-sinf – ikkiga; 9-sinf – uch guruhga.
+- **Bo‘zatov:** Ajiniyoz dostoni / Berdaq tug‘ilgan joy. **“Darbadar el”** – Jiyen Jirov.
+- **Ernazarbiy:** Buxoro elchisi / Berdaq dostoni qahramoni / Ernazarqal’a.
+- **Kimishek** – qiz to‘yda kiyadigan; **savkele** – kumush va marjonli bosh kiyim (qoraqalpoq).
+- **Jul:** ot zirhi (9-sinf) / Buxoroda urush solig‘i.
+- **Muhammad Solih – ikki kishi:** “Shayboniynoma” (XVI asr) / “Tarixi jadidayi Toshkand” (XIX asr).
