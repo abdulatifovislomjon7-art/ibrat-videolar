@@ -5,3 +5,5 @@ Agar scratchpad o'chsa: PDFlar /root/.claude/uploads/39b7afe1-.../ da.
 
 ## Bajarilgan
 - 1-01: 7-sinf §1–8 (bet 3–26) tayyor
+- 1-02: 7-sinf §9–12 (bet 27–40) tayyor
+- 1-03: 7-sinf §13–18 (bet 41–62) tayyor
