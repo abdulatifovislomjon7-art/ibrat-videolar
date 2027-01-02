@@ -36,3 +36,16 @@
 - **G‘aznaviylar lavozimlari:** voliy – viloyat hukmdori, amid – viloyat boshqaruvchisi; rais – shahar hokimi, kutvol – shahar boshqaruvchisi.
 - **Etnogenez:** qarluqlar → o‘zbek, tojik; o‘g‘uzlar → turkman, ozarbayjon, qoraqalpoq.
 - **Ilk madrasa** – Farjak (Buxoro, X asr). “Ustod” → “shayx ul-islom”.
+
+## Mo‘g‘ullar istilosi va Jaloliddin
+- **Elchilar:** Bahouddin Roziy – Xorazmshohniki (1216); Mahmud Yalavoch – Chingizxonniki (1218); Ibn Kafroj Bug‘ro – o‘ldirilgan elchi; G‘oyirxon (Inolchiq) – O‘tror noibi.
+- **Qamal muddatlari:** O‘tror 5 oy (+1 oy ark) / Buxoro 12 kun / Samarqand 3 kun / Xo‘jand ~1 oy / Urganch 7 oy.
+- **Qoracha Hojib** – O‘trorda taslim bo‘lgan xoin; **G‘oyirxon** – oxirigacha kurashib Samarqandda qatl etilgan.
+- **Temur Malik** (Xo‘jand hokimi, XIII asr) ≠ **Amir Temur** (XIV asr).
+- **Parvon (1221)** – Jaloliddin g‘alabasi; **Sind (25.11.1221)** – Jaloliddin yengilgan. Dastlabki yirik g‘alaba – **Valiyon**.
+- **Sind jangi sanasi:** matnda 25-noyabr, izohda 24–26-noyabr.
+- **Jaloliddin poytaxti – Tabriz** (Ozarbayjon markaz).
+- **Ukalar:** G‘iyosiddin (Pirshoh) – Kirmon, Sheroz, Isfahon egasi, birinchi xoin, Kirmon hokimi qatl etgan. **Sharofulmulk** – bosh vazir, fitna, qatl.
+- **Yubileylar:** Kubro 850 yillik – 1995; Jaloliddin qaror 1998, 800 yillik 1999, orden 30.08.2000.
+- **Tarixi arba’ ulus** – Mirzo Ulug‘bek asari (Jaloliddin haqida ma’lumot bor).
+- **Taynol no‘yon** (1227, Isfahon) ≠ **Shiki Xutuxu** (1221, Parvon).
