@@ -136,11 +136,15 @@
 <script src="node_modules/gsap/dist/SplitText.min.js"></script>
 <script>
   gsap.registerPlugin(SplitText);
-  const TOTAL = 34;
-  const FACT_LEN = 5.6;
+  // Vaqtlar: ovozli variantda timing.json dan keladi (har gap uzunligiga mos)
+  const DEFAULT_T = { intro: 3.1, facts: [5.6, 5.6, 5.6, 5.6, 5.6], outro: 2.9 };
   const fmt = (n) => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 
-  window.buildTimeline = function () {
+  window.buildTimeline = function (T) {
+    T = T || DEFAULT_T;
+    const starts = []; let acc = T.intro;
+    T.facts.forEach((d) => { starts.push(acc); acc += d; });
+    const TOTAL = acc + T.outro;
     const tl = gsap.timeline({ paused: true, defaults: { duration: 0.6, ease: "power3.out" } });
     const dots = gsap.utils.toArray(".dots i");
 
@@ -151,12 +155,13 @@
       .from(".intro .s", { y: 50, opacity: 0 }, 0.9)
       .to(".glow", { opacity: 0.35, background: "#facc15", duration: 1 }, 0)
       .to(q.chars, { scale: 1.15, yoyo: true, repeat: 1, duration: 0.15, stagger: 0.03 }, 1.6)
-      .to(".intro", { opacity: 0, scale: 0.9, duration: 0.45, ease: "power2.in" }, 2.75)
-      .to(".dots", { opacity: 1, duration: 0.4 }, 2.9);
+      .to(".intro", { opacity: 0, scale: 0.9, duration: 0.45, ease: "power2.in" }, T.intro - 0.35)
+      .to(".dots", { opacity: 1, duration: 0.4 }, T.intro - 0.2);
 
     // --- Faktlar
     gsap.utils.toArray(".fact").forEach((f, i) => {
-      const start = 3.1 + i * FACT_LEN;
+      const start = starts[i];
+      const FACT_LEN = T.facts[i];
       const color = f.dataset.color;
       const words = SplitText.create(f.querySelector(".txt"), { type: "words", wordsClass: "word", aria: "none" }).words;
       tl.set(f, { visibility: "visible" }, start)
@@ -200,7 +205,7 @@
     });
 
     // --- Yakun
-    const o = 3.1 + 5 * FACT_LEN;   // 31.1 s
+    const o = acc;
     tl.set(".outro", { visibility: "visible" }, o)
       .to(".glow", { background: "#facc15", opacity: 0.3, duration: 0.6 }, o)
       .to(".dots", { opacity: 0, duration: 0.3 }, o)

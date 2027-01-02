@@ -2,7 +2,7 @@
 import { createRequire } from "node:module";
 const { chromium } = createRequire(import.meta.url)("playwright"); // oldindan o'rnatilgan Playwright
 import { execFileSync } from "node:child_process";
-import { mkdirSync, rmSync } from "node:fs";
+import { mkdirSync, rmSync, existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -17,7 +17,10 @@ const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
 await page.goto("file://" + path.join(dir, "index.html") + "?render");
 await page.evaluate(() => document.fonts.ready);
-const duration = await page.evaluate(() => window.buildTimeline());
+// timing.json bo'lsa (ovozli variant), vaqtlar undan olinadi
+const timingPath = path.join(dir, "timing.json");
+const timing = existsSync(timingPath) ? JSON.parse(readFileSync(timingPath, "utf8")) : null;
+const duration = await page.evaluate((t) => window.buildTimeline(t), timing);
 const total = Math.round(duration * FPS);
 
 for (let i = 0; i < total; i++) {
