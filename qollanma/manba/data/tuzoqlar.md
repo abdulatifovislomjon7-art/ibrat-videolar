@@ -67,3 +67,25 @@
 - **“Qutadg‘u bilig”** Koshg‘arda tugatilgan; **“Devonu lug‘otit turk”** Bag‘dodda tugatilgan.
 - **Tarkidunyochilik:** faqat Yassaviya; Kubroviya va Naqshbandiya rad etadi.
 - **Yubileylar 1998 okt.:** Buxoriy 1225, Farg‘oniy 1200. **2000:** Moturidiy 1130, Marg‘inoniy 910. **1995:** Zamaxshariy 920, Kubro 850.
+
+## Amir Temur
+- **Loy jangi (1365)** – Temur va Husayn yengilgan; g‘olib Ilyosxo‘ja.
+- **Sarbadorlar:** Kalaviy va Xurdak – Husayn qatl ettirgan; Mavlonozoda – Temur qutqargan.
+- **1370:** 10-aprel Balx, 11-aprel qurultoy (amir), iyul – Samarqand poytaxt.
+- **Uluslar:** Shohrux – Hirot; Mironshoh – Tabriz; Umarshayx – Sheroz; Pirmuhammad – G‘azna/Balx.
+- **Burong‘or** – o‘ng, **juvong‘or** – chap; **manglay** – avangard, **izofa** – zaxira, **qanbul** – yon qo‘riqchi; **hazora** – 1000, **tuman** – 10 000.
+- **Genrix III** – Kastiliya (Klavixo); **Genrix IV** – Angliya; **Karl VI** – Fransiya.
+- **Mironshoh** – “katolik oqimining homiysi”.
+- **Pirmuhammad** – rasmiy voris; **Xalil Sulton** – taxtni egallagan (1405.03.18).
+- **Sheroz:** Fors markazi (Umarshayx) ≠ Samarqand yonidagi Sheroz qishlog‘i (1409, 1451 janglar).
+
+## Temuriylar
+- **Ulug‘bek jang natijalari:** Qizilravot 1410 – yengildi; Issiqko‘l 1425 – g‘alaba; Dashti Qipchoq – omadsiz; Tarnob 1448 – g‘alaba; Damashq qishlog‘i 1449 – yengildi.
+- **Abdullatif** tamg‘ani bekor qildi, **Ulug‘bek** tamg‘ani oshirdi.
+- **Beruniy 1029 yulduz** ≠ **Ulug‘bek 1018 yulduz**.
+- **Ulug‘bek madrasalari:** 1417 Buxoro, 1420 Samarqand, 1433 G‘ijduvon.
+- **Abulqosim Bobur** (Shohrux nabirasi) ≠ **Zahiriddin Muhammad Bobur**.
+- **Mirxond** – “Ravzat us-safo”; **Xondamir** (nabirasi) – uni tugatgan va “Habib us-siyar”ni yozgan.
+- **Unvonlar:** Moniyi Soniy – Behzod; Aflotuni zamon – Qozizoda Rumiy; davrining Ptolomeyi – Ali Qushchi; Qiblat ul-kuttob / Sulton ul-xattotin – Sultonali Mashhadiy; nasta’liq – Mirali Tabriziy.
+- **Zakot** va **qopchur** – ikkalasi chorvadan 2,5%.
+- **Yer egaligi:** mo‘g‘ullarda “mulki inju”, temuriylarda “jamoa yerlari”.

@@ -10,3 +10,5 @@ Agar scratchpad o'chsa: PDFlar /root/.claude/uploads/39b7afe1-.../ da.
 - 1-04: 7-sinf §19–23 (bet 63–81) tayyor
 - 1-05: 7-sinf §24–26 (bet 82–90) tayyor
 - 1-06: 7-sinf §27–30 (bet 91–108) tayyor
+- 1-07: 7-sinf §31–36 (bet 109–133) tayyor
+- 1-08: 7-sinf §37–43 (bet 133–156) tayyor — I QISM TUGADI
