@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Kichik o‘lim va katta o‘lim</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+
+  /* Fon qatlamlari: tungi ko'k (uyqu) va qabr ustidagi oltin shafaq */
+  .sky { position: absolute; inset: 0; }
+  .sky.night { background: linear-gradient(180deg, #050a1a 0%, #0b1733 45%, #142448 100%); }
+  .sky.dusk  { opacity: 0; background: linear-gradient(180deg, #040306 0%, #0d0a10 40%, #2a1a10 78%, #6b4216 100%); }
+  .glow { position: absolute; border-radius: 50%; filter: blur(110px); opacity: 0; }
+  .glow.blue { width: 760px; height: 760px; left: 160px; top: 120px; background: #2b4f9e; }
+  .glow.gold { width: 1200px; height: 620px; left: -60px; top: 1380px; background: #c4812a; }
+
+  #stars .s { position: absolute; border-radius: 50%; background: #fff; }
+
+  .moon {
+    position: absolute; left: 640px; top: 250px; width: 190px; height: 190px; border-radius: 50%;
+    box-shadow: 46px 22px 0 0 #f4e7c3; filter: drop-shadow(0 0 38px rgba(244,231,195,.55));
+  }
+
+  .graves { position: absolute; left: 0; bottom: 0; width: 1080px; height: 560px; }
+
+  .label {
+    position: absolute; top: 560px; width: 100%; display: flex; justify-content: center; align-items: center; gap: 28px;
+    font-family: "Inter Display", "Inter", sans-serif; font-weight: 600; font-size: 30px; letter-spacing: 10px;
+  }
+  .label i { display: block; width: 90px; height: 2px; background: currentColor; opacity: .6; }
+  .label.l1 { color: #9cb8ee; }
+  .label.l2 { color: #e0b063; }
+
+  .text {
+    position: absolute; top: 690px; left: 70px; width: 940px; text-align: center;
+    font-family: "Caladea", serif; font-size: 82px; line-height: 1.38; color: #eef1f7;
+  }
+  .text .word { display: inline-block; }
+  .t1 .hl { color: #a9c8ff; }
+  .t2 .hl { color: #f2c46d; }
+  .t2 .q  { display: inline-block; color: #ffd98a; text-shadow: 0 0 30px rgba(255,200,110,.55); }
+  .ammo { font-style: italic; }
+
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(0,0,0,.65) 100%); }
+  .fade { position: absolute; inset: 0; background: #000; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="sky night"></div>
+  <div class="sky dusk"></div>
+  <div class="glow blue"></div>
+  <div class="glow gold"></div>
+  <div id="stars"></div>
+  <div class="moon"></div>
+
+  <!-- Qabristonning sodda silueti: qir, toshlar va bitta daraxt -->
+  <svg class="graves" viewBox="0 0 1080 560" preserveAspectRatio="none">
+    <path fill="#07050a" d="M0 330 C 180 290, 360 300, 540 318 S 900 300, 1080 280 L1080 560 L0 560 Z"/>
+    <g fill="#07050a">
+      <path d="M150 336 v-70 a34 34 0 0 1 68 0 v70 z"/>
+      <path d="M300 330 v-96 a40 40 0 0 1 80 0 v96 z"/>
+      <path d="M470 326 v-64 a30 30 0 0 1 60 0 v64 z"/>
+      <path d="M640 322 v-104 a42 42 0 0 1 84 0 v104 z"/>
+      <path d="M810 316 v-72 a34 34 0 0 1 68 0 v72 z"/>
+      <rect x="946" y="150" width="14" height="170"/>
+      <path d="M953 60 C 900 110, 880 170, 925 205 C 900 230, 930 265, 953 250 C 976 265, 1006 230, 981 205 C 1026 170, 1006 110, 953 60 Z"/>
+    </g>
+  </svg>
+
+  <div class="label l1"><i></i>KICHIK O‘LIM — UYQU<i></i></div>
+  <div class="text t1">Kichik o‘lim bo‘lmish <span class="hl">uyqudan</span> huzurlanish uchun xonani <span class="hl">sovitib</span>, divanni <span class="hl">tartibga</span> keltiramiz.</div>
+
+  <div class="label l2"><i></i>KATTA O‘LIM — QABR<i></i></div>
+  <div class="text t2"><span class="ammo">Ammo</span> katta o‘limdan huzurlanish uchun <span class="hl">qabrlarimizni</span> <span class="hl">toat-ibodat</span> bilan sovitib, <span class="hl">amallarimizni</span> tartibga <span class="q">keltirdikmi?</span></div>
+
+  <div class="vignette"></div>
+  <div class="fade"></div>
+</div>
+
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="node_modules/gsap/dist/SplitText.min.js"></script>
+<script>
+  gsap.registerPlugin(SplitText);
+  const TOTAL = 27;
+
+  // Har safar bir xil yulduzlar chiqishi uchun urug'li tasodif
+  let seed = 7;
+  const rnd = (a, b) => { seed = (seed * 16807) % 2147483647; return a + (b - a) * (seed / 2147483647); };
+
+  window.buildTimeline = function () {
+    const starsEl = document.getElementById("stars");
+    for (let i = 0; i < 90; i++) {
+      const s = document.createElement("div");
+      const size = rnd(2, 5.5);
+      s.className = "s";
+      Object.assign(s.style, { width: size + "px", height: size + "px", left: rnd(0, 1080) + "px", top: rnd(0, 1250) + "px" });
+      s.dataset.o = rnd(0.35, 1).toFixed(2);
+      starsEl.appendChild(s);
+    }
+    const stars = gsap.utils.toArray("#stars .s");
+
+    const t1 = SplitText.create(".t1", { type: "words", wordsClass: "word", aria: "none" });
+    const t2 = SplitText.create(".t2", { type: "words", wordsClass: "word", aria: "none" });
+    gsap.set(".graves", { yPercent: 100 });
+
+    const tl = gsap.timeline({ paused: true, defaults: { duration: 0.9, ease: "power3.out" } });
+
+    // --- Kirish: tun, oy, yulduzlar
+    tl.addLabel("intro", 0)
+      .to(".fade", { opacity: 0, duration: 1.4, ease: "sine.out" }, "intro")
+      .to(".glow.blue", { opacity: 0.45, duration: 2.5, ease: "sine.out" }, "intro")
+      .from(".moon", { y: 120, opacity: 0, duration: 2.6, ease: "power2.out" }, "intro")
+      .fromTo(stars, { opacity: 0 }, { opacity: (i, el) => el.dataset.o, duration: 1.2, stagger: { each: 0.012, from: "random" } }, "intro+=0.3");
+    // Yulduzlar sekin miltillaydi (cheklangan takror, timeline uzunligi aniq qoladi)
+    stars.forEach((s, i) => {
+      if (i % 3) return;
+      tl.to(s, { opacity: 0.15, duration: 1.3, yoyo: true, repeat: 7, ease: "sine.inOut" }, 1.6 + (i % 7) * 0.35);
+    });
+    tl.to(".moon", { y: -30, duration: 11, ease: "sine.inOut" }, 0.5);
+
+    // --- 1-qism: uyqu
+    tl.addLabel("p1", 1.2)
+      .from(".l1", { opacity: 0, y: -24, letterSpacing: "26px", duration: 1.2 }, "p1")
+      .from(t1.words, { opacity: 0, y: 36, filter: "blur(10px)", duration: 1.0, stagger: 0.24 }, "p1+=0.5")
+      .to(".t1 .hl", { textShadow: "0 0 26px rgba(150,190,255,.8)", duration: 0.8, stagger: 0.25, ease: "sine.inOut" }, ">+0.3");
+
+    // --- O'tish: uyqudan qabrga
+    tl.addLabel("shift", 9.6)
+      .to([t1.words, ".l1"], { opacity: 0, y: -40, filter: "blur(12px)", duration: 0.9, stagger: 0.02, ease: "power2.in" }, "shift")
+      .to(".sky.dusk", { opacity: 1, duration: 2.2, ease: "sine.inOut" }, "shift+=0.3")
+      .to(".glow.blue", { opacity: 0, duration: 1.8 }, "shift+=0.3")
+      .to(".moon", { opacity: 0.25, duration: 2 }, "shift+=0.3")
+      .to(stars, { opacity: (i, el) => el.dataset.o * 0.35, duration: 2 }, "shift+=0.3")
+      .to(".graves", { yPercent: 0, duration: 2.6, ease: "power2.out" }, "shift+=0.4")
+      .to(".glow.gold", { opacity: 0.6, duration: 2.6, ease: "sine.out" }, "shift+=0.6");
+
+    // --- 2-qism: qabr va savol
+    tl.addLabel("p2", 11.2)
+      .from(".l2", { opacity: 0, y: -24, letterSpacing: "26px", duration: 1.2 }, "p2")
+      .from(t2.words[0], { opacity: 0, scale: 1.6, filter: "blur(14px)", duration: 1.3, ease: "power2.out" }, "p2+=0.5")
+      .from(t2.words.slice(1), { opacity: 0, y: 36, filter: "blur(10px)", duration: 1.0, stagger: 0.27 }, "p2+=1.6")
+      .to(".t2 .hl", { textShadow: "0 0 26px rgba(242,196,109,.75)", duration: 0.8, stagger: 0.25, ease: "sine.inOut" }, ">+0.2")
+      .to(".t2 .q", { scale: 1.08, duration: 0.9, yoyo: true, repeat: 3, ease: "sine.inOut", transformOrigin: "50% 60%" }, ">");
+
+    // --- Yakun: savol ekranda qoladi, keyin sekin qorayish
+    tl.addLabel("outro", 24.6)
+      .to("#stage", { scale: 1.04, duration: 2.4, ease: "sine.in" }, "outro")
+      .to(".fade", { opacity: 1, duration: 1.8, ease: "sine.in" }, "outro+=0.6");
+
+    tl.set({}, {}, TOTAL);
+    window.tl = tl;
+    return TOTAL;
+  };
+
+  if (!location.search.includes("render")) {
+    document.fonts.ready.then(() => { window.buildTimeline(); window.tl.play(); });
+  }
+</script>
+</body>
+</html>
